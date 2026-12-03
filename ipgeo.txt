@@ -1,6 +1,6 @@
 #TeraSwitch Inc. (AS20326) Self-published IP Geolocation
 #This file contains a self-published geofeed as defined in https://datatracker.ietf.org/doc/html/draft-google-self-published-geofeeds-02
-#Last update: December 02, 2026
+#Last update: December 03, 2026
 #Contact: noc@teraswitch.com
 74.118.142.0/24,US,US-CA,Los Angeles,90012
 204.16.241.0/24,US,US-PA,Pittsburgh,15212
@@ -109,6 +109,7 @@
 82.139.237.0/24,NL,NL-NH,Amsterdam,1012
 89.106.8.0/23,GB,GB-LND,London,4LH
 89.106.10.0/23,DE,DE-HE,Frankfurt,60437
+94.118.115.0/24,DE,DE-HE,Frankfurt,60437
 95.135.30.0/24,US,US-CA,Los Angeles,90012
 104.164.29.0/24,DE,DE-HE,Frankfurt,60437
 104.164.42.0/24,US,US-NJ,Newark,07102
